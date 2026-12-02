@@ -117,7 +117,7 @@ with those notes and a SHA-256. `ci.yml` runs lint/type/tests/docs/exe on pushes
 ## Open items
 
 - No `LICENSE` file yet (README states MIT); the exe bundles LGPL components (PySide6/Qt,
-  LibRaw via rawpy) that need license texts in the release. Employer (ams OSRAM) copyright
+  LibRaw via rawpy) that need license texts in the release. Employer (indie Semiconductor) copyright
   question is unresolved — ask before changing license headers.
 - `spec.md` is the original design spec and is partly outdated (no `gui/state.py`;
   `imaging.py`/`selftest.py` were added).
